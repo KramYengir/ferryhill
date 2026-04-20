@@ -9,22 +9,22 @@ export const menuItems = [
         id: 1,
         name: "Haddock",
         sizes: [
-          { size: "Large", price: 6.2 },
-          { size: "Small", price: 4.2 },
+          { size: "Large", price: 6.5 },
+          { size: "Small", price: 4.4 },
         ],
       },
       {
         id: 2,
         name: "Cod",
         sizes: [
-          { size: "Large", price: 6.2 },
-          { size: "Small", price: 4.2 },
+          { size: "Large", price: 6.5 },
+          { size: "Small", price: 4.4 },
         ],
       },
       {
         id: 3,
         name: "Plaice",
-        price: 6.5,
+        price: 6.6,
       },
       {
         id: 4,
@@ -63,8 +63,8 @@ export const menuItems = [
         id: 10,
         name: "Fish Barm",
         sizes: [
-          { size: "Large", price: 6.9 },
-          { size: "Small", price: 4.9 },
+          { size: "Large", price: 7.1 },
+          { size: "Small", price: 5.1 },
         ],
       },
       {
@@ -83,8 +83,8 @@ export const menuItems = [
         id: 12,
         name: "Chips",
         sizes: [
-          { size: "Large", price: 3.7 },
-          { size: "Regular", price: 2.7 },
+          { size: "Large", price: 3.8 },
+          { size: "Regular", price: 2.8 },
           { size: "Small", price: 2.3 },
         ],
         info: "Cheesy Chips Add £1",
@@ -102,8 +102,8 @@ export const menuItems = [
       {
         id: 14,
         name: "Scallops",
-        price: 3.0,
-        info: "Or 70p Each",
+        price: 3.6,
+        info: "Or 80p Each",
       },
       {
         id: 141,
@@ -357,8 +357,8 @@ export const menuItems = [
         id: 51,
         name: "Fish",
         sizes: [
-          { size: "Large", price: 6.4 },
-          { size: "Small", price: 4.4 },
+          { size: "Large", price: 6.7 },
+          { size: "Small", price: 4.6 },
         ],
       },
       {
@@ -509,7 +509,7 @@ export const menuItems = [
       {
         id: 71,
         name: "Small Fish, Chips & Peas",
-        price: 6.2,
+        price: 6.4,
         info: "Served In A Tray",
       },
     ],
