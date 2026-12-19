@@ -9,22 +9,22 @@ export const menuItems = [
         id: 1,
         name: "Haddock",
         sizes: [
-          { size: "Large", price: 6.5 },
-          { size: "Small", price: 4.4 },
+          { size: "Large", price: 6.8 },
+          { size: "Small", price: 4.5 },
         ],
       },
       {
         id: 2,
         name: "Cod",
         sizes: [
-          { size: "Large", price: 6.5 },
-          { size: "Small", price: 4.4 },
+          { size: "Large", price: 6.8 },
+          { size: "Small", price: 4.5 },
         ],
       },
       {
         id: 3,
         name: "Plaice",
-        price: 6.6,
+        price: 7.0,
       },
       {
         id: 4,
@@ -63,15 +63,15 @@ export const menuItems = [
         id: 10,
         name: "Fish Barm",
         sizes: [
-          { size: "Large", price: 7.1 },
-          { size: "Small", price: 5.1 },
+          { size: "Large", price: 7.4 },
+          { size: "Small", price: 5.2 },
         ],
       },
       {
         id: 11,
         name: "Fish Bites",
         info: "5 Pieces",
-        price: 3.5,
+        price: 4.0,
       },
     ],
   },
@@ -194,7 +194,7 @@ export const menuItems = [
       {
         id: 27,
         name: "100% Chicken Fillet Burger",
-        price: 4.1,
+        price: 4.4,
       },
       {
         id: 28,
@@ -299,22 +299,22 @@ export const menuItems = [
       {
         id: 42,
         name: "Plain",
-        price: 3.0,
+        price: 3.3,
       },
       {
         id: 43,
         name: "Double",
-        price: 4.0,
+        price: 4.5,
       },
       {
         id: 44,
         name: "Cheese",
-        price: 3.3,
+        price: 3.6,
       },
       {
         id: 45,
         name: "Double Cheese",
-        price: 4.6,
+        price: 5.0,
       },
       {
         id: 46,
@@ -357,8 +357,8 @@ export const menuItems = [
         id: 51,
         name: "Fish",
         sizes: [
-          { size: "Large", price: 6.7 },
-          { size: "Small", price: 4.6 },
+          { size: "Large", price: 7.0 },
+          { size: "Small", price: 4.7 },
         ],
       },
       {
